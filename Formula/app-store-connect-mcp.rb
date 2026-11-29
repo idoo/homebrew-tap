@@ -10,23 +10,23 @@ class AppStoreConnectMcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/idoo/app-store-connect-mcp/releases/download/v0.29.1/app-store-connect-mcp_0.29.1_darwin_arm64.tar.gz"
-      sha256 "cbf7f71b6f6f283b1f6765e76586c27eb3821f1b8902463c8ffb2625bb680103"
+      url "https://github.com/idoo/app-store-connect-mcp/releases/download/v0.30.0/app-store-connect-mcp_0.30.0_darwin_arm64.tar.gz"
+      sha256 "3bd9bc88aaeca369879f96b40ee075a2ccaf427876b157658e7268749ab7da2e"
     end
     on_intel do
-      url "https://github.com/idoo/app-store-connect-mcp/releases/download/v0.29.1/app-store-connect-mcp_0.29.1_darwin_amd64.tar.gz"
-      sha256 "05fd21617a057a9ac00f2d0044c9f2111d30406eb6b228afbdb1338598cb275b"
+      url "https://github.com/idoo/app-store-connect-mcp/releases/download/v0.30.0/app-store-connect-mcp_0.30.0_darwin_amd64.tar.gz"
+      sha256 "b06a33703bb8c37b559001fa561bcc87756e4b5cac69832e8c22c84a33ea8d10"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/idoo/app-store-connect-mcp/releases/download/v0.29.1/app-store-connect-mcp_0.29.1_linux_arm64.tar.gz"
-      sha256 "43955c2a6d6ed52afa828d5910f3e62045ed603b0efc7cc2be938bea973ad134"
+      url "https://github.com/idoo/app-store-connect-mcp/releases/download/v0.30.0/app-store-connect-mcp_0.30.0_linux_arm64.tar.gz"
+      sha256 "390bc8b36541a1c6138b521bf84767f13c3bc13dc2438a734c4bccc073d00f92"
     end
     on_intel do
-      url "https://github.com/idoo/app-store-connect-mcp/releases/download/v0.29.1/app-store-connect-mcp_0.29.1_linux_amd64.tar.gz"
-      sha256 "6a7c55851c6952469a182c90ca5181cf9e0204950ea66608d6cb88cc340e6226"
+      url "https://github.com/idoo/app-store-connect-mcp/releases/download/v0.30.0/app-store-connect-mcp_0.30.0_linux_amd64.tar.gz"
+      sha256 "212f74e12073fc8df56c7b8fc431d777bec3e6f1c60f6b015a9a8d5d2b190847"
     end
   end
 
